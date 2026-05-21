@@ -1,0 +1,1 @@
+just a simple program to tell info about your os
